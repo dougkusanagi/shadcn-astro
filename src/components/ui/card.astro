@@ -1,0 +1,21 @@
+---
+interface Props {
+  size?: "default" | "sm";
+  class?: string;
+}
+
+const { size = "default", class: className } = Astro.props as Props;
+
+const baseClasses = "rounded-lg border bg-card text-card-foreground shadow-sm";
+
+const sizes = {
+  default: "",
+  sm: "p-4"
+};
+
+const classes = `${baseClasses} ${sizes[size]} ${className || ""}`.trim();
+---
+
+<div class={classes}>
+  <slot />
+</div>
