@@ -14,7 +14,6 @@
     "src",
     "README.md"
   ],
-  "main": "index.js",
   "type": "module",
   "exports": {
     ".": "./src/index.ts"
