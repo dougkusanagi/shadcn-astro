@@ -2,6 +2,18 @@
   "name": "shadcn-astro",
   "version": "1.0.0",
   "description": "Astro version of shadcn/ui components",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dougkusanagi/shadcn-astro.git"
+  },
+  "bugs": {
+    "url": "https://github.com/dougkusanagi/shadcn-astro/issues"
+  },
+  "homepage": "https://github.com/dougkusanagi/shadcn-astro#readme",
+  "files": [
+    "src",
+    "README.md"
+  ],
   "main": "index.js",
   "type": "module",
   "exports": {
